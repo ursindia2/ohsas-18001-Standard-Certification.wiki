@@ -8,6 +8,7 @@ Occupational health and safety (OHSAS) 18001 is a globally standard for manageme
 * Steps towards sustainable company
 * To Increased health protection of employees
 * Help To reduce issues of health and safety 
+
 The primary aim of OHSAS 18001 is to reducing and preventing accidents/accident connected loss of life, equipment, time and injuries to environment. URS offers OHSAS 18001 Standard Certification in worldwide including in India. URS is UKAS authorized OHSAS 18001 Certification body and issued UKAS authorized OHSAS 18001 Certification in all over India.
 
 OHSAS 18001 Standard Certification is eligible for any kind of firms without matter of size and help to focus on continually improving in processes of occupational health and safety system. OHSAS 18001 standard Certification is to focus on quality standard of processes of occupational health and safety system and attract more Certify customers. OHSAS 18001 Standard Certification is to focus on quality based processes of occupational health & safety system and to add more Certify customers. After certify from OHSAS 18001 Standard Certification an firm is able to achieve better occupational health and safety performance in organization. An organization get lot of benefits from OHSAS 18001 Standard and to increase more satisfy customers with good performance of occupational health and safety System. 
